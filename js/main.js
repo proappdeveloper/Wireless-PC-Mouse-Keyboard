@@ -1,0 +1,148 @@
+// ========================================================================
+// Wireless: PC Mouse & Keyboard - Landing Page Interactive Scripts
+// ========================================================================
+
+document.addEventListener('DOMContentLoaded', () => {
+  // 1. Showcase Tab Switcher
+  const tabs = document.querySelectorAll('.showcase-tab');
+  const showcaseTitle = document.getElementById('showcaseTitle');
+  const showcaseDesc = document.getElementById('showcaseDesc');
+  const showcaseList = document.getElementById('showcaseList');
+  const showcaseImg = document.getElementById('showcaseImg');
+
+  const showcaseData = {
+    touchpad: {
+      title: 'Precision Multi-Touch Trackpad',
+      desc: 'Silky smooth cursor movement powered by fast UDP streaming. Features tap-to-click, two-finger right click, and a dedicated tactile vertical scrolling bar.',
+      points: [
+        'Zero-lag UDP fast mouse cursor injection',
+        'Intuitive vertical scroll wheel for smooth page navigation',
+        'Customizable cursor speed & pointer acceleration',
+        'Haptic vibration feedback on clicks and taps'
+      ],
+      img: 'assets/img/screen_touchpad.png'
+    },
+    airmouse: {
+      title: '3D Gyroscope Air Mouse',
+      desc: 'Point and move your cursor in free space simply by tilting and waving your smartphone. Ideal for couch navigation, media PCs, and presentations.',
+      points: [
+        'Real-time 6-axis gyroscope & accelerometer fusion',
+        'Instant "Recenter" calibration button',
+        'Hold-to-drag button for effortless window moving',
+        'Smooth low-pass sensor filter for jitter-free tracking'
+      ],
+      img: 'assets/img/screen_airmouse.png'
+    },
+    presentation: {
+      title: 'Professional Presentation Clicker',
+      desc: 'Command the room during your PowerPoint, Google Slides, or Keynote presentations. Large tactile buttons for slide transitions, fullscreen, and screen blanking.',
+      points: [
+        'Large Next & Previous slide buttons with tactile haptics',
+        'Start Slideshow from beginning or current slide (F5 / Shift+F5)',
+        'One-tap "Blank Screen" (B key) for audience focus',
+        'Exit presentation shortcut'
+      ],
+      img: 'assets/img/screen_presentation.png'
+    },
+    keyboard: {
+      title: 'Full PC Keyboard & Function Keys',
+      desc: 'Type with speed and comfort. Access the complete set of desktop keys including Escape, Tab, Windows Key, Control, Alt, and F1 through F12.',
+      points: [
+        'Full desktop modifier keys (Ctrl, Alt, Shift, Win)',
+        'Voice-to-Text input directly from phone microphone',
+        'Dedicated NumPad mode for rapid financial and data entry',
+        'Fast clipboard text sync between phone and PC'
+      ],
+      img: 'assets/img/screen_keyboard.png'
+    },
+    receiver: {
+      title: 'Modern Windows Receiver Dashboard',
+      desc: 'A lightweight native Windows service with deep dark UI, live network diagnostics, and 1-second instant pairing via high-contrast QR code.',
+      points: [
+        'Instant pairing via camera QR scan — zero IP typing',
+        '6-digit pairing PIN code authentication with AES-256 token vault',
+        'Dual Wi-Fi and Bluetooth RFCOMM active listening',
+        'Minimizes to System Tray with zero background CPU load'
+      ],
+      img: 'assets/img/pc_receiver.png'
+    }
+  };
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+
+      const targetKey = tab.getAttribute('data-target');
+      const data = showcaseData[targetKey];
+      if (!data) return;
+
+      // Animate transition
+      showcaseImg.style.opacity = '0';
+      setTimeout(() => {
+        showcaseTitle.textContent = data.title;
+        showcaseDesc.textContent = data.desc;
+        showcaseList.innerHTML = data.points.map(pt => `<li>${pt}</li>`).join('');
+        showcaseImg.src = data.img;
+        showcaseImg.style.opacity = '1';
+      }, 150);
+    });
+  });
+
+  // 2. FAQ Accordion
+  const faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(item => {
+    const question = item.querySelector('.faq-question');
+    question.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      faqItems.forEach(i => i.classList.remove('open'));
+      if (!isOpen) {
+        item.classList.add('open');
+      }
+    });
+  });
+
+  // 3. Mobile Navigation Drawer Toggle
+  const navToggle = document.getElementById('navToggle');
+  const navMobile = document.getElementById('navMobile');
+
+  if (navToggle && navMobile) {
+    navToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navToggle.classList.toggle('open');
+      navMobile.classList.toggle('open');
+    });
+
+    // Close when a link inside the mobile menu is clicked
+    navMobile.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.classList.remove('open');
+        navMobile.classList.remove('open');
+      });
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!navMobile.contains(e.target) && !navToggle.contains(e.target)) {
+        navToggle.classList.remove('open');
+        navMobile.classList.remove('open');
+      }
+    });
+  }
+
+  // 4. Smooth scrolling for internal anchor links on current page
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href === '#' || href === '') return;
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+});
