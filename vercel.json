@@ -1,6 +1,12 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/download/:path*",
+      "destination": "/downloads/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/downloads/WirelessReceiverSetup.exe",

@@ -43,9 +43,9 @@ A modern, high-converting, responsive landing page by **RubelTech Studio** for d
 
 ## 🔗 Official Distribution Links
 
-* **Google Play Store**: [Wireless: PC Mouse & Keyboard on Google Play](https://play.google.com/store/apps/details?id=com.rubeltech.wirelesspcmousekeyboard)
-* **Windows Installer (Setup.exe)**: [Google Drive Mirror](https://drive.google.com/file/d/1VU9W9E11liFmNQdyeM5VrA0m0M3aU9BL/view?usp=sharing)
-* **Windows Portable Edition (.zip)**: [Google Drive Mirror](https://drive.google.com/file/d/1RN5D_gBI1bRoCXSguCyeZiD-nM9us2ck/view?usp=sharing)
+* **Google Play Store**: [Wireless: PC Mouse & Keyboard on Google Play](https://play.google.com/store/apps/details?id=com.wirelesspc.mousekeyboard)
+* **Windows Installer (Setup.exe)**: Direct download at `downloads/WirelessReceiverSetup.exe` (54.0 MB)
+* **Windows Portable Edition (.zip)**: [Google Drive Mirror](https://drive.google.com/file/d/1MrN0asW9KxyoWdu-9B_EJddOw3E8C64K/view?usp=sharing)
 
 ---
 
