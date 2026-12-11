@@ -37,7 +37,7 @@ A modern, high-converting, responsive landing page by **RubelTech Studio** for d
 3. Import your GitHub repository.
 4. If this is a subfolder, set the **Root Directory** to `landing-page`.
 5. Click **"Deploy"**!
-6. Vercel will give you a live production URL like `https://wireless-pc-control.vercel.app`!
+6. Vercel will give you a live production URL like `https://wireless-pc-mouse-keyboard.vercel.app/`!
 
 ---
 
@@ -45,7 +45,7 @@ A modern, high-converting, responsive landing page by **RubelTech Studio** for d
 
 * **Google Play Store**: [Wireless: PC Mouse & Keyboard on Google Play](https://play.google.com/store/apps/details?id=com.wirelesspc.mousekeyboard)
 * **Windows Installer (Setup.exe)**: Direct download at `downloads/WirelessReceiverSetup.exe` (54.0 MB)
-* **Windows Portable Edition (.zip)**: [Google Drive Mirror](https://drive.google.com/file/d/1MrN0asW9KxyoWdu-9B_EJddOw3E8C64K/view?usp=sharing)
+* **Windows Portable Edition (.zip)**: [Google Drive Mirror](https://drive.google.com/file/d/1FfXnG2RXob0UIlerBjoZ9GtfdWJ1LGSu/view?usp=sharing)
 
 ---
 
