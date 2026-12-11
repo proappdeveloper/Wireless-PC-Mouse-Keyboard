@@ -40,7 +40,6 @@ function getPlacement(el) {
   if (el.closest(".hero")) return "hero";
   if (el.closest(".navbar")) return "navbar";
   if (el.closest("#downloads")) return "download_hub";
-  if (el.closest("#download-stats")) return "download_stats";
   if (el.closest(".footer")) return "footer";
   return "page_body";
 }
