@@ -145,4 +145,57 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 5. Client-Side Download Counter (localStorage persistence)
+  const DOWNLOAD_STATS_KEY = 'wpmc_download_counts_v1';
+  const elTotalDownloads = document.getElementById('statTotalDownloads');
+  const elSetupCount = document.getElementById('statSetupCount');
+  const elPortableCount = document.getElementById('statPortableCount');
+
+  function getDownloadCounts() {
+    try {
+      const raw = localStorage.getItem(DOWNLOAD_STATS_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        return {
+          setup: Math.max(0, Number(parsed.setup) || 0),
+          portable: Math.max(0, Number(parsed.portable) || 0)
+        };
+      }
+    } catch (_) {}
+    return { setup: 0, portable: 0 };
+  }
+
+  function saveDownloadCounts(counts) {
+    try {
+      localStorage.setItem(DOWNLOAD_STATS_KEY, JSON.stringify(counts));
+    } catch (_) {}
+  }
+
+  function renderDownloadCounts(counts) {
+    const fmt = new Intl.NumberFormat('en-US');
+    if (elSetupCount) elSetupCount.textContent = fmt.format(counts.setup);
+    if (elPortableCount) elPortableCount.textContent = fmt.format(counts.portable);
+    if (elTotalDownloads) elTotalDownloads.textContent = fmt.format(counts.setup + counts.portable);
+  }
+
+  if (elTotalDownloads || elSetupCount || elPortableCount) {
+    renderDownloadCounts(getDownloadCounts());
+
+    document
+      .querySelectorAll('a[href*="WirelessReceiverSetup.exe"], a[href*="WirelessReceiver-Portable.zip"], a[href*="1FfXnG2RXob0UIlerBjoZ9GtfdWJ1LGSu"]')
+      .forEach((link) => {
+        link.addEventListener('click', () => {
+          const href = link.getAttribute('href') || '';
+          const counts = getDownloadCounts();
+          if (href.includes('WirelessReceiverSetup.exe')) {
+            counts.setup += 1;
+          } else {
+            counts.portable += 1;
+          }
+          saveDownloadCounts(counts);
+          renderDownloadCounts(counts);
+        });
+      });
+  }
 });
