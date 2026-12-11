@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/style.css?v=2.2">
+  <link rel="stylesheet" href="css/style.css?v=2.3">
 
   <!-- Firebase Web Analytics -->
   <script type="module" src="js/firebase-analytics.js"></script>
@@ -79,74 +79,79 @@
   <!-- ================= HERO SECTION ================= -->
   <section class="hero">
     <div class="container">
-      <div class="hero-pill">
-        <span class="pulse"></span>
-        Ultra-Low Latency Wi-Fi &amp; Bluetooth Remote
-      </div>
+      <div class="hero-grid">
+        <!-- Left Column: Copy, CTAs & Highlights -->
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="pulse"></span>
+            Ultra-Low Latency Wi-Fi &amp; Bluetooth Remote
+          </div>
 
-      <h1 class="hero-title">
-        Turn Your Phone into a <br>
-        <span class="gradient-text">Pro PC Controller</span> in 1 Second
-      </h1>
+          <h1 class="hero-title">
+            Turn Your Phone into a <br>
+            <span class="gradient-text">Pro PC Controller</span> in 1 Second
+          </h1>
 
-      <p class="hero-subtitle">
-        High-precision multi-touch trackpad, mechanical keyboard, 3D gyro air mouse, and presentation clicker for Windows 10 &amp; 11. Connect instantly using your phone camera and QR code.
-      </p>
+          <p class="hero-subtitle">
+            High-precision multi-touch trackpad, mechanical keyboard, 3D gyro air mouse, and presentation clicker for Windows 10 &amp; 11. Connect instantly using your phone camera and QR code.
+          </p>
 
-      <div class="hero-cta">
-        <a href="downloads/WirelessReceiverSetup.exe" download="WirelessReceiverSetup.exe" class="btn btn-primary btn-lg">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.401H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>
-          Download for Windows
-        </a>
-        <a href="https://play.google.com/store/apps/details?id=com.wirelesspc.mousekeyboard" target="_blank" rel="noopener" class="btn btn-playstore btn-lg">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.43 2.43 0 01-.61-.954V2.768c.162-.36.38-.686.61-.954zm11.39 11.39l2.428 2.428-11.45 6.49 9.022-8.918zm0-2.408l-9.022-8.92 11.45 6.49-2.428 2.43zm1.205 1.204l3.197-1.812a1.765 1.765 0 010 3.09l-3.197-1.812z"/></svg>
-          Get on Google Play
-        </a>
-      </div>
+          <div class="hero-cta">
+            <a href="downloads/WirelessReceiverSetup.exe" download="WirelessReceiverSetup.exe" class="btn btn-primary btn-lg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.401H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>
+              Download for Windows
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.wirelesspc.mousekeyboard" target="_blank" rel="noopener" class="btn btn-playstore btn-lg">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.43 2.43 0 01-.61-.954V2.768c.162-.36.38-.686.61-.954zm11.39 11.39l2.428 2.428-11.45 6.49 9.022-8.918zm0-2.408l-9.022-8.92 11.45 6.49-2.428 2.43zm1.205 1.204l3.197-1.812a1.765 1.765 0 010 3.09l-3.197-1.812z"/></svg>
+              Get on Google Play
+            </a>
+          </div>
 
-      <div class="hero-specs-bar">
-        <span>⚡ &lt; 4ms Real-Time UDP Latency</span>
-        <span>•</span>
-        <span>📷 Instant 1-Second QR Link</span>
-        <span>•</span>
-        <span>🔒 256-Bit Token Authentication</span>
-        <span>•</span>
-        <span>📳 Tactile Haptic Click Clicks</span>
-      </div>
+          <div class="hero-specs-bar">
+            <span>⚡ &lt; 4ms Real-Time UDP Latency</span>
+            <span>•</span>
+            <span>📷 Instant 1-Second QR Link</span>
+            <span>•</span>
+            <span>🔒 256-Bit Token Authentication</span>
+            <span>•</span>
+            <span>📳 Tactile Haptic Feedback</span>
+          </div>
+        </div>
 
-      <!-- Hero Visual Showcase -->
-      <div class="hero-mockup-wrap">
-        <img src="assets/img/pc_receiver.png" alt="Windows Receiver Dashboard" class="mockup-pc">
+        <!-- Right Column: Hero Visual Showcase -->
+        <div class="hero-mockup-wrap">
+          <img src="assets/img/pc_receiver.png?v=4.0" alt="Windows Receiver Dashboard" class="mockup-pc">
 
-        <!-- Realistic Flagship Mobile Device Mockup (iPhone Pro Frame) -->
-        <div class="iphone-mockup">
-          <!-- Physical Hardware Buttons -->
-          <div class="iphone-hw-btn iphone-action-btn"></div>
-          <div class="iphone-hw-btn iphone-vol-up"></div>
-          <div class="iphone-hw-btn iphone-vol-down"></div>
-          <div class="iphone-hw-btn iphone-power-btn"></div>
+          <!-- Realistic Flagship Mobile Device Mockup (iPhone Pro Frame) -->
+          <div class="iphone-mockup">
+            <!-- Physical Hardware Buttons -->
+            <div class="iphone-hw-btn iphone-action-btn"></div>
+            <div class="iphone-hw-btn iphone-vol-up"></div>
+            <div class="iphone-hw-btn iphone-vol-down"></div>
+            <div class="iphone-hw-btn iphone-power-btn"></div>
 
-          <!-- Phone Outer Titanium Bezel Case -->
-          <div class="iphone-case">
-            <!-- Top Speaker Earpiece Grill -->
-            <div class="iphone-speaker"></div>
+            <!-- Phone Outer Titanium Bezel Case -->
+            <div class="iphone-case">
+              <!-- Top Speaker Earpiece Grill -->
+              <div class="iphone-speaker"></div>
 
-            <!-- OLED Screen -->
-            <div class="iphone-screen">
-              <!-- Dynamic Island Pill -->
-              <div class="dynamic-island">
-                <span class="di-camera"></span>
-                <span class="di-sensor"></span>
+              <!-- OLED Screen -->
+              <div class="iphone-screen">
+                <!-- Dynamic Island Pill -->
+                <div class="dynamic-island">
+                  <span class="di-camera"></span>
+                  <span class="di-sensor"></span>
+                </div>
+
+                <!-- Actual App Home Page -->
+                <img src="assets/img/app_home.png?v=4.0" alt="Wireless: PC Mouse &amp; Keyboard App Home Screen" class="iphone-display-img">
+
+                <!-- Front Glass Reflection Glare -->
+                <div class="iphone-glass-glare"></div>
+
+                <!-- iOS Home Indicator Line -->
+                <div class="iphone-home-indicator"></div>
               </div>
-
-              <!-- Actual App Home Page -->
-              <img src="assets/img/app_home.png?v=3.0" alt="Wireless: PC Mouse &amp; Keyboard App Home Screen" class="iphone-display-img">
-
-              <!-- Front Glass Reflection Glare -->
-              <div class="iphone-glass-glare"></div>
-
-              <!-- iOS Home Indicator Line -->
-              <div class="iphone-home-indicator"></div>
             </div>
           </div>
         </div>
@@ -483,6 +488,6 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=2.2"></script>
+  <script src="js/main.js?v=2.4"></script>
 </body>
 </html>
