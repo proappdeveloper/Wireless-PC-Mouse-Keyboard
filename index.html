@@ -228,6 +228,60 @@
     </div>
   </section>
 
+  <!-- ================= LIVE DOWNLOAD STATS & PACKAGED DELIVERABLES ================= -->
+  <section class="section" id="download-stats">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Packaged Deliverables</span>
+        <h2 class="section-title">Total Downloads &amp; Windows Releases</h2>
+        <p class="section-subtitle">Real-time download counters updated automatically whenever visitors download the Windows Installer or Portable ZIP.</p>
+      </div>
+
+      <div class="stats-grid">
+        <!-- Total Combined Downloads -->
+        <div class="stat-card featured">
+          <div class="stat-top-row">
+            <span class="stat-label">Total PC Downloads</span>
+            <span class="stat-sync-pill" id="statSyncBadge">Syncing…</span>
+          </div>
+          <div class="stat-number gradient-text" id="statTotalDownloads">0</div>
+          <p class="stat-desc">Combined downloads of Windows Installer (<code>Setup.exe</code>) and Portable Edition (<code>.zip</code>).</p>
+          <div class="stat-meta-row">
+            <span>Version: <strong>v1.0.0 (64-bit Win 10/11)</strong></span>
+          </div>
+        </div>
+
+        <!-- Windows Installer Counter -->
+        <div class="stat-card">
+          <div class="stat-top-row">
+            <span class="stat-label">Windows Installer</span>
+            <span class="stat-size-pill">56,508,056 bytes (53.9 MB)</span>
+          </div>
+          <div class="stat-number" id="statSetupCount">0</div>
+          <code class="stat-file-badge">downloads/WirelessReceiverSetup.exe</code>
+          <p class="stat-desc">Reskinned Inno Setup wizard with Firewall rule &amp; shortcuts.</p>
+          <a href="downloads/WirelessReceiverSetup.exe" download="WirelessReceiverSetup.exe" class="btn btn-primary card-btn">
+            Download Setup.exe
+          </a>
+        </div>
+
+        <!-- Portable ZIP Counter -->
+        <div class="stat-card">
+          <div class="stat-top-row">
+            <span class="stat-label">Portable Edition ZIP</span>
+            <span class="stat-size-pill">75,536,640 bytes (72.0 MB)</span>
+          </div>
+          <div class="stat-number" id="statPortableCount">0</div>
+          <code class="stat-file-badge">downloads/WirelessReceiver-Portable.zip</code>
+          <p class="stat-desc">Zero-install standalone receiver archive ready for USB or folder run.</p>
+          <a href="downloads/WirelessReceiver-Portable.zip" download="WirelessReceiver-Portable.zip" class="btn btn-gdrive card-btn">
+            Download Portable.zip
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= KEY FEATURES GRID ================= -->
   <section class="section" id="features">
     <div class="container">
